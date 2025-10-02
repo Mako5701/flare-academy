@@ -1,0 +1,56 @@
+{
+    "name": "Flare Academy (scrapped)",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "settings-blocks": "github:microsoft/pxt-settings-blocks#v1.0.0",
+        "arcade-tile-util": "github:microsoft/arcade-tile-util#v1.2.0",
+        "arcade-story": "github:microsoft/arcade-storytelling#v1.0.3",
+        "storyboard": "*",
+        "browser-events": "*",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v2.0.59",
+        "tag": "v2.0.59",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/9ac32db04cae4ac1aca1d3d49e26192f6d6fac23",
+        "target": "2.0.59",
+        "pxt": "11.3.63",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#fff7e4",
+        "#f98284",
+        "#feaae4",
+        "#ffc384",
+        "#fff7a0",
+        "#87a889",
+        "#b0eb93",
+        "#b0a9e4",
+        "#accce4",
+        "#b3e3da",
+        "#d9c8bf",
+        "#6c5671",
+        "#ffe6c6",
+        "#dea38b",
+        "#28282e"
+    ]
+}
